@@ -2,3 +2,5 @@ Git is a version control system.
 It helps track changes in code.
 Git is useful for team collaboration.
 It keeps project history.
+Git allows branching and merging.
+It is widely used in software development.
